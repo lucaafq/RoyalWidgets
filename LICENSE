@@ -1,0 +1,3 @@
+Change the Bundle Identifier of both targets to your own, for example
+com.yourname.RoyalWidgets and com.yourname.RoyalWidgets.RoyalWidgetsWidget
+(the widget's identifier must start with the app's).
